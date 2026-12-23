@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mobile Screen Sharing to Browser (WebRTC)
 
 Live stream your Android device screen directly to any web browser using WebRTC and Node.js.
@@ -53,3 +54,7 @@ The server will start on `http://localhost:3000`.
 
 ## 📄 License
 MIT License
+=======
+# Mobile-Screen-Sharing-App
+A mobile screen sharing application using Android and WebRTC over a local network.
+>>>>>>> eadeefdedf0d6b7691d2f84ce181275cb9631be9
