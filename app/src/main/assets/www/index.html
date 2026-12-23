@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Screen Share Receiver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container" id="loginScreen">
+    <h1>Mobile Screen Sharing</h1>
+    <p class="subtitle">Enter Password</p>
+    <div class="login-form">
+        <input type="password" id="loginPasswordInput" placeholder="Password" autocomplete="off">
+        <button id="continueBtn">Continue</button>
+        <div class="auth-error" id="authError"></div>
+    </div>
+</div>
+
+<div class="container" id="mainScreen" style="display:none;">
+    <h1>Mobile Screen Share</h1>
+    <div class="status" id="status">Disconnected</div>
+
+    <div class="controls">
+        <input type="text" id="roomInput" placeholder="Enter Room ID" value="share-room">
+        <button id="joinBtn">Join Stream</button>
+    </div>
+
+    <div class="video-container">
+        <video
+                id="remoteVideo"
+                autoplay
+                playsinline
+                muted
+                controls>
+        </video>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

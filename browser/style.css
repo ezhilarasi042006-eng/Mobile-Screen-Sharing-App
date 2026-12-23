@@ -1,0 +1,157 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #1a73e8;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.subtitle {
+    color: #555;
+    margin-top: -0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.status {
+    padding: 0.5rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    background: #ffebee;
+    color: #c62828;
+}
+
+.status.connected {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.controls {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 320px;
+    margin: 0 auto;
+}
+
+.auth-error {
+    color: #c62828;
+    font-size: 0.9rem;
+    min-height: 1.2em;
+}
+
+input {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 200px;
+    max-width: 100%;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+button {
+    padding: 0.8rem 1.5rem;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #1557b0;
+}
+
+button:disabled {
+    background-color: #90b8ea;
+    cursor: not-allowed;
+}
+
+.video-container {
+    background: #000;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    max-height: 60vh;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Mobile-friendly layout - covers common phone widths (~360-412px) as well
+   as anything narrower. Stacks controls, widens inputs/buttons to fill the
+   available width, and trims padding so nothing gets cut off or forces
+   horizontal scrolling. */
+@media (max-width: 480px) {
+    body {
+        align-items: flex-start;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        min-height: 100vh;
+        border-radius: 0;
+        padding: 1.25rem 1rem;
+        box-sizing: border-box;
+    }
+
+    h1 {
+        font-size: 1.25rem;
+    }
+
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .controls input,
+    .controls button,
+    .login-form input,
+    .login-form button {
+        width: 100%;
+    }
+
+    .login-form {
+        max-width: 100%;
+    }
+
+    .video-container {
+        max-height: none;
+    }
+}

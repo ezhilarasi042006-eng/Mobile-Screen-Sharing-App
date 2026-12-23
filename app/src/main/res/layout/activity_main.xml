@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mobile Screen Sharing"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Server Status:"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/serverStatusValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="\u25CB Starting..."
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Local IP Address (this phone, on the current Wi-Fi/LAN):"
+            android:textSize="14sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/localIpValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detecting..."
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textIsSelectable="true"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Port:"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/portValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2222"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Open this URL on another device's browser:"
+            android:textSize="14sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/urlValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detecting..."
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textIsSelectable="true"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnCopyUrl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Copy URL"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connect the viewing device to the SAME Wi-Fi network. This is a local network address, not a public internet address - it only works for devices on this Wi-Fi/LAN."
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/roomIdInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Room ID"
+            android:text="share-room"
+            android:inputType="text"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Screen Sharing"/>
+
+    </LinearLayout>
+</ScrollView>
